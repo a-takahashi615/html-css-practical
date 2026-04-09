@@ -1,0 +1,160 @@
+/* 全体設定 */
+body {
+  color: #000000;
+  background-color: #ffffff;
+  font-family: "Noto Sans JP", sans-serif;
+}
+
+.index-h2 {
+  font-size: 34px;
+  text-align: center;
+  padding: 60px 0 40px 0;
+}
+
+p {
+  font-size: 18px;
+}
+
+/* ヘッダー */
+#navi {
+  font-size: 34px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 150px;
+}
+
+#navi a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.title {
+  border: 1px #000000 solid;
+  padding: 5px 20px;
+}
+
+.sub {
+  display: flex;
+  margin-right: 10px;
+}
+
+.sub a {
+  margin: 20px;
+}
+
+/* メインビジュアル */
+#main-visual img {
+  width: 100%;
+  vertical-align: bottom;
+}
+
+/* Aboutセクション */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-photo {
+  width: 20%;
+  border-radius: 50%; /* 正円にする */
+  aspect-ratio: 1 / 1; /* 縦横比を1:1に固定 */
+  object-fit: cover;   /* 画像が伸びないように調整 */
+}
+
+.about-text {
+  margin-left: 100px;
+}
+
+#about h3 {
+  font-size: 24px;
+}
+
+#about ul {
+  font-size: 18px;
+}
+
+/* worksセクション */
+#works {
+  width: 60%;
+  margin: 0 auto 40px auto;
+}
+
+.works-container {
+  display: flex; 
+  justify-content: space-between;
+}
+
+.works-list {
+  display: flex;
+  flex-direction: column;
+  width: 32%;
+}
+
+.works-photo {
+  width: 100%;
+}
+
+/* フッター */
+#copyright {
+  text-align: center;
+}
+
+/* スマホデザイン */
+@media screen and (max-width: 767px) {
+
+  /* 全体設定 */
+  .index-h2 {
+    font-size: 34px;
+    text-align: center;
+    padding: 20px 0 10px 0;
+  }
+
+  /* ヘッダー */
+  #navi {
+    margin: 30px 20px;
+  }
+
+  /* Aboutセクション */
+  .about-container {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .about-photo {
+    width: 100%;
+  }
+
+  .about-text {
+    margin-left: 0;
+  }
+
+  #about h3 {
+   text-align: left;
+  }
+
+/* worksセクション */
+  #works {
+    width: 90%;
+    margin: 0 auto 40px auto;
+  }
+
+.works-container {
+  display: flex; 
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.works-list {
+  width: 100%;
+}
+
+#works p {
+  text-align: center;
+}
+
+}
